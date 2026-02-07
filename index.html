@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>For Prachi ❤️</title>
+  <meta name="description" content="A special message for Prachi">
+</head>
+
+<body>
+  <div id="slide-container">
+    <div class="slide active" id="slide1">
+      <div class="slide-content">
+        <h1 class="glow-text fade-in">Hello Prachi Ji</h1>
+        <p class="fade-in-delay">Yaha pe click krre</p>
+        <button class="pulse-button click-here-btn" onclick="goToSlide2()">Click Here ❤️</button>
+      </div>
+    </div>
+
+    <div class="slide" id="slide2">
+      <div class="slide-content">
+        <button class="back-button" onclick="goToSlide1()">← Back</button>
+        <h1 class="glow-text sorry-text">Sorry Meri Jaan</h1>
+        <div class="button-container">
+          <button class="yes-btn pulse-button" onclick="showYesSlide()">Yes</button>
+          <button class="no-btn" id="noButton" onmouseenter="repelButton()">No</button>
+          <button class="yes-meri-jaan-btn pulse-button" onclick="showProposal()">Yes Meri Jaan ❤️</button>
+          <button class="beautiful-girl-btn pulse-button" onclick="showVideo()">To See Most Beautiful Girllll Click Here ❤️</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" id="slide3-yes">
+      <div class="slide-content">
+        <button class="back-button" onclick="goToSlide2()">← Back</button>
+        <h2 class="glow-text fade-in">Thank You! ❤️</h2>
+        <div class="photo-container fade-in-delay">
+          <img id="couple-photo" src="new/img11.jpeg" alt="Our Photo" class="couple-photo">
+          <div class="photo-comment">
+            <p id="photo-comment-text">You are the most beautiful person in my life ❤️</p>
+          </div>
+        </div>
+        <div class="paragraph-container fade-in-delay-2">
+          <p id="paragraph-text">💔 तुम्हारे बिना चिरागों में रोशनी न रहेगी 🕯️<br>क्या कहें क्या गुजरेगी इस दिल पर 💫<br>जिंदा तो रहेंगे पर जिंदगी न रहेगी ❤️<br><br>Sorry baby 💕</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" id="slide4-proposal">
+      <div class="slide-content proposal-content">
+        <button class="back-button" onclick="goToSlide2()">← Back</button>
+        <h2 class="glow-text fade-in">Hey Prachi ❤️</h2>
+        <div class="photo-container fade-in-delay">
+          <img id="proposal-photo" src="new/solo.jpeg" alt="Beautiful Prachi" class="couple-photo">
+        </div>
+        <div class="proposal-letter fade-in-delay-2">
+          <p>Prachi meri jaan,</p>
+          <p>I love you the most in the world, bht jyada haa. I'm stupid but I'm not itna stupid ki stop loving you.</p>
+          <p>Sorry and thank you meko hamesha jelne ke liye.</p>
+          <p>I Love You meri jaan ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" id="slide5-video">
+      <div class="slide-content">
+        <button class="back-button" onclick="goToSlide2()">← Back</button>
+        <h2 class="glow-text fade-in">Most Beautiful Girl ❤️</h2>
+        <div class="video-container fade-in-delay">
+          <video id="beautiful-video" width="800" height="600" controls autoplay>
+            <source src="new/vide1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <audio id="backgroundMusic" autoplay loop>
+      <source src="new/Kabhi-Na-Kabhi-To-Miloge(PaglaSongs).mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <button id="audio-controls" onclick="toggleAudio()">🎵 Music</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
